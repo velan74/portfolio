@@ -1,41 +1,4 @@
-const resumeSections = [
-  {
-    label: 'Experience',
-    icon: (
-      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0H8m8 0a2 2 0 012 2v6a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2" />
-      </svg>
-    ),
-    items: ['Web Developer Intern — Tekzow (Jan–Feb 2025)'],
-  },
-  {
-    label: 'Education',
-    icon: (
-      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-      </svg>
-    ),
-    items: ['BCA — East Point Group of Institutions (2022–2025)'],
-  },
-  {
-    label: 'Projects',
-    icon: (
-      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
-      </svg>
-    ),
-    items: ['Full-Stack Notes App (MERN + JWT)'],
-  },
-  {
-    label: 'Skills',
-    icon: (
-      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-      </svg>
-    ),
-    items: ['React · Node.js · MongoDB · Express · JWT · Git'],
-  },
-]
+import resume from'/Velan_K_Resume.pdf';
 
 export default function Resume() {
   return (
@@ -70,7 +33,7 @@ export default function Resume() {
             {/* Download button */}
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href="/Velan_K_Resume.pdf"
+                href='/Velan_K_Resume.pdf'
                 download="Velan_K_Resume.pdf"
                 className="inline-flex items-center justify-center gap-3 font-poppins font-semibold bg-cyan-400 text-navy px-7 py-3.5 rounded-xl hover:bg-cyan-300 transition-all duration-200 hover:scale-105 group"
               >
